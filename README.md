@@ -17,7 +17,7 @@ Applies and compares several classic image processing techniques on a sample ima
 Results are displayed side-by-side using Matplotlib.
 
 ### `convolution_visualizer.html`
-An interactive browser tool that visualizes how convolution works pixel-by-pixel on a real image (the classic "cameraman" test image): pick a kernel (edge detection, blur, sharpen, etc.), and watch the sliding window and resulting output update live on an HTML5 canvas.
+An interactive browser tool that visualizes how convolution works pixel-by-pixel on a real image (the classic "cameraman" test image): pick a kernel (edge detection, blur, sharpen, etc.), and watch the sliding window and resulting output update live on an HTML5 canvas. Includes an Arabic / English language toggle (top-left corner).
 
 ### `results.png` / `sample_input.jpg`
 Sample input and output comparison images.
