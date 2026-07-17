@@ -19,9 +19,6 @@ Results are displayed side-by-side using Matplotlib.
 ### `convolution_visualizer.html`
 An interactive browser tool that visualizes how convolution works pixel-by-pixel on a real image (the classic "cameraman" test image): pick a kernel (edge detection, blur, sharpen, etc.), and watch the sliding window and resulting output update live on an HTML5 canvas.
 
-### `Basic_Image_Processing_Slides.pptx`
-Presentation slides accompanying the project (group project).
-
 ### `results.png` / `sample_input.jpg`
 Sample input and output comparison images.
 
@@ -41,4 +38,4 @@ For the visualizer, just open `convolution_visualizer.html` in a browser.
 
 ## Context
 
-Originally built as a university coursework project (joint presentation with a teammate); the code and interactive visualizer were written individually.
+Originally built as university coursework (joint project with a teammate); the code and interactive visualizer were written individually.
